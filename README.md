@@ -36,11 +36,7 @@ This sample demonstrates how to use the Syncfusion [Blazor Skeleton](https://www
 
 1. Open the repository folder in Visual Studio Code.
 2. Open the integrated terminal.
-3. Navigate to the `BlazorApp_Skeleton` project directory.
-
-```bash
-cd BlazorApp_Skeleton
-```
+3. Ensure you are in the repository root directory, where the `BlazorApp_Skeleton.csproj` file is located.
 4. Restore project dependencies:
 
 ```bash
